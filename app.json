@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Scanner Barcode",
+    "slug": "scanner-barcode",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.scannerbarcode.app",
+      "permissions": ["CAMERA", "VIBRATE"],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Kamera dipakai untuk memindai barcode." }],
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}
